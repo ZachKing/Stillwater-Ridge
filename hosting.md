@@ -6,7 +6,7 @@ Use the Windows **Town Alpha 07** client with this **protocol 21** host. The ded
 
 ## Install from your Windows PC
 
-**Use the single Windows file** `Install-Stillwater-Town07.exe`. It includes the Linux payload. Run it in a writable folder. Enter the public IPv4 address shown in Contabo, your usual SSH user and optional SSH port when asked. You can also run this in PowerShell with your address in place of the example. Leave your Windows execution policy as it is.
+**Use the single Windows file** `Install-Stillwater-Town07.exe`. It includes the Linux payload. Run it in a writable folder. Enter your servers public IPv4 address, your usual SSH user and optional SSH port when asked. You can also run this in PowerShell with your address in place of the example. Leave your Windows execution policy as it is.
 
 ```powershell
 .\Install-Stillwater-Town07.exe -Server 192.0.2.10 -User root
