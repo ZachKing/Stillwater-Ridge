@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stillwater Ridge · A Pacific Northwest hunting sim</title>
+<meta name="theme-color" content="#111c19">
+<meta name="description" content="Follow blacktail through a 256 km² wilderness. Play Stillwater Ridge solo or with up to three friends. Download the Windows alpha and the optional Ubuntu server.">
+<meta property="og:title" content="Stillwater Ridge · Town Alpha 07">
+<meta property="og:description" content="A first-person hunting sim set in the Pacific Northwest. Watch the trailer and join the Windows playtest.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zachking.github.io/Stillwater-Ridge/">
+<meta property="og:image" content="https://zachking.github.io/Stillwater-Ridge/media/cover.jpg">
+<meta property="og:image:alt" content="Stillwater Ridge over a misty conifer valley at dawn">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="crest.svg" type="image/svg+xml">
+<link rel="preload" href="media/dawn.jpg" as="image" fetchpriority="high">
+<link rel="stylesheet" href="ridge.css?v=07">
+<script src="ridge.js?v=07" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+<symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.8 21 12 6 20.2Z"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+<a class="skip" href="#reserve">Skip to the reserve</a>
+<main>
+<section class="hero" aria-labelledby="game">
+<div class="land" role="presentation"><img id="scene" src="media/dawn.jpg" alt="" width="1920" height="1080" fetchpriority="high"></div>
+<header>
+<a class="brand" href="#top"><img src="crest.svg" alt="" width="62" height="38"><span>Stillwater Ridge</span></a>
+<nav aria-label="Main" id="nav"><a href="#reserve">The reserve</a><a href="#field">Field guide</a><a href="#coop">Co-op</a></nav>
+<a class="get" href="#download">Get the alpha<svg aria-hidden="true"><use href="#down"/></svg></a>
+<button class="mobile" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+</header>
+<div class="hero-main">
+<div class="kicker">Town Alpha 07<span class="diamond"></span>Windows PC</div>
+<h1 id="game">Stillwater<br><em>Ridge</em></h1>
+<p>Hunt blacktail through the forests of the Pacific Northwest. Go alone or bring up to three friends.</p>
+<div class="actions">
+<a class="primary" href="https://github.com/ZachKing/Stillwater-Ridge/releases/download/town-alpha-07/Stillwater-Ridge-Town-Alpha-07-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+<a class="watch" href="media/stillwater-ridge.mp4" data-play><span><svg aria-hidden="true"><use href="#play"/></svg></span>Watch trailer <small>0:48</small></a>
+</div>
+</div>
+<div class="hero-foot">
+<a href="#reserve" class="scroll"><i></i>Explore the reserve</a>
+<div class="reel" role="group" aria-label="In-game views">
+<div class="frame-count"><span id="current">01</span><i></i>06</div>
+<span id="caption" aria-live="polite">First light</span>
+<button aria-label="Previous view" id="prev"><svg><use href="#arrow"/></svg></button>
+<button aria-label="Next view" id="next"><svg><use href="#arrow"/></svg></button>
+</div>
+</div>
+</section>
+<section class="reserve paper" id="reserve">
+<div class="wrap">
+<div class="reserve-content">
+<div class="eyebrow">The reserve</div>
+<h2>Where the herd<br><em>remembers.</em></h2>
+<p>Yesterday’s tracks lead to an empty meadow. The blacktail heard your quad last time. Leave it at camp, check the wind and try the creek before the mist lifts.</p>
+<p>Repeated encounters change a herd’s routes and feeding times. Give a place a few quiet days and the deer may come back.</p>
+<a class="line-link" href="media/stillwater-ridge.mp4" data-play>Watch the game trailer <svg><use href="#play"/></svg></a>
+</div>
+<figure class="portrait">
+<img src="media/buck.jpg" alt="A blacktail buck turning its ear toward the far creek bank" width="1920" height="1080" loading="lazy">
+<figcaption><span>Black-tailed deer</span><em>Early autumn</em></figcaption>
+</figure>
+</div>
+<div class="facts wrap">
+<div>256 <i>km²</i><small>Connected wilderness</small></div>
+<div>7 <i>lakes</i><small>From Stillwater to Lookout</small></div>
+<div>6 <i>outposts</i><small>Fuel, service and recovery</small></div>
+<div>1–4 <i>hunters</i><small>Solo and private co-op</small></div>
+</div>
+</section>
+<section class="field" id="field">
+<div class="wrap">
+<div class="eyebrow">Field guide</div>
+<div class="intro"><h2>Your first <em>morning.</em></h2><a class="line-link" href="field-guide.txt">All controls and tips <svg><use href="#up-right"/></svg></a></div>
+<div class="field-layout">
+<figure class="detail"><img id="detail-photo" src="media/map.jpg" alt="The reserve map held in both hands" width="1920" height="1080" loading="lazy"></figure>
+<div class="steps">
+<details open data-image="map" data-alt="The reserve map held in both hands">
+<summary><small>01</small>Leave camp</summary>
+<p>Choose <b>New Hunt</b>. Press <kbd>M</kbd> to unfold your map or <kbd>G</kbd> to set a GPS pin. With empty hands, hold <kbd>4</kbd> at the camp tap to fill your bottle. By the creek, crouch, look down at the water and hold <kbd>4</kbd> to filter it.</p>
+</details>
+<details data-image="forest" data-alt="Early sunlight filtering through the trees onto ferns and a trail">
+<summary><small>02</small>Read the sign</summary>
+<p>Press <kbd>T</kbd> to check the wind. Hold <kbd>Ctrl</kbd> to stalk and try <kbd>B</kbd> for binoculars. Watch for hoofprints, scuffed soil and flattened grass. A first hit reserves your tag. You have 24 in-game hours to finish the search.</p>
+</details>
+<details data-image="quad" data-alt="A hunter climbing onto a mud-spattered olive utility quad">
+<summary><small>03</small>Pack out</summary>
+<p>Hold <kbd>F</kbd> to inspect a recovered animal. Equip the knife with <kbd>3</kbd> and hold <kbd>F</kbd> for each step. Carry quarters back on foot or load the quad. Give each bag 30 in-game minutes in the camp cooler.</p>
+</details>
+<details data-image="town" data-alt="The timber storefronts of the trading post and general store in Cedar Crossing">
+<summary><small>04</small>Drive to town</summary>
+<p>Follow the forest roads to Cedar Crossing. Walk a chilled bag to the trading post counter and hold <kbd>F</kbd> for an offer. Weight, freshness, damage and recovery affect the price. The outfitter down the street sells your next tag.</p>
+</details>
+</div></div></div>
+</section>
+<section class="coop" id="coop"><div class="wrap">
+<div class="eyebrow">Private co-op</div>
+<h2>Share a <em>camp.</em></h2>
+<p>Four hunters share the same wildlife, weather and camp. Keep your own journal, wallet and quad. Track together, lift a heavy bag with a friend and split the proceeds on your in-game phone.</p>
+<div class="actions"><a class="primary" href="#join">Set up a shared hunt <svg><use href="#arrow"/></svg></a><a class="line-link" href="https://github.com/ZachKing/Stillwater-Ridge/blob/main/hosting.md">Ubuntu hosting guide <svg><use href="#up-right"/></svg></a></div>
+</div></section>
+<section class="paper downloads" id="download">
+<div class="wrap">
+<div class="eyebrow">Town Alpha 07 &nbsp; / &nbsp; Playtest</div>
+<h2>Get the <em>alpha.</em></h2>
+<div class="choices">
+<article><div class="label">01 &nbsp; / &nbsp; Play</div>
+<h3>Windows game</h3>
+<p>The full client for solo play, joining friends or hosting from your PC. The installer includes the reserve, field guide and notices.</p>
+<div class="meta">Windows x64 <span>625 MB</span></div>
+<a class="primary" href="https://github.com/ZachKing/Stillwater-Ridge/releases/download/town-alpha-07/Stillwater-Ridge-Town-Alpha-07-Setup.exe"><svg><use href="#down"/></svg>Download for Windows</a>
+</article>
+<article id="host"><div class="label">02 &nbsp; / &nbsp; Host &nbsp; · &nbsp; Optional</div>
+<h3>Ubuntu server</h3>
+<p>Keep a private reserve online. Run the Windows launcher to install the CPU-only server over SSH on Ubuntu 26.04 LTS x86-64.</p>
+<div class="meta">PowerShell &amp; OpenSSH <span>256 MB</span></div>
+<a class="primary" href="https://github.com/ZachKing/Stillwater-Ridge/releases/download/town-alpha-07/Install-Stillwater-Town07.exe"><svg><use href="#down"/></svg>Download SSH installer</a>
+</article>
+</div>
+<div class="files"><a href="https://github.com/ZachKing/Stillwater-Ridge/releases/tag/town-alpha-07">All files &amp; release notes ↗</a><a href="SHA256SUMS">SHA-256 checksums ↗</a><a href="https://github.com/ZachKing/Stillwater-Ridge/blob/main/hosting.md">Hosting guide ↗</a></div>
+<div class="qa">
+<h3>Before you head out</h3>
+<div>
+<details open><summary>Will it run on my PC?</summary><p>Use Windows 10 or 11 x64, a CPU with AVX2 and FMA and a compatible Vulkan 1.3 graphics driver. Allow 2 GB of free space for setup, the game and saves. Setup checks hardware support. We tested on an RTX 2080 at 1080p SDR. Start with High and try Medium or Low in busy areas.</p><p>The installers are unsigned. Check the file name and <a href="SHA256SUMS">SHA-256</a> before running them. Keep your saves folder private.</p></details>
+<details id="join"><summary>How do friends connect?</summary><p>On the same build, choose <b>Multiplayer → Host a Hunt</b> and enable private network joins. Friends need a reachable address on UDP 27245. Open your phone with <kbd>P</kbd>, tap Bank and privately send each guest a different invitation. Friends use Direct Join with your IPv4 address, port and their code.</p><p>A PC-hosted world closes when the host leaves. For an independent server, follow the <a href="https://github.com/ZachKing/Stillwater-Ridge/blob/main/hosting.md">Ubuntu guide</a>. The public tab uses self-hosted directories.</p></details>
+<details><summary>What’s still in development?</summary><p>Expect rough edges in character animation, vegetation, lighting and frame pacing. Built-in voice, trail cameras and the camp trophy display are planned for later builds. This playtest includes animal injury and field dressing. You can lower the injury detail in Settings.</p></details>
+<details><summary>How do I save or uninstall?</summary><p>Return to the title through the solo pause menu to save. Use Continue on your next visit. Reopen the installer to remove the game files. Your saves stay on the computer. Back them up privately before trying future versions.</p></details>
+<details><summary>Where can I report a problem?</summary><p>Open a <a href="https://github.com/ZachKing/Stillwater-Ridge/issues/new">playtest report</a>. Include your graphics preset, GPU, nearest landmark and the last action you took. Reports are public. Leave out private addresses, saves, keys and invite codes.</p></details>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer><a class="brand" href="#top"><img src="crest.svg" alt="" width="62" height="38"><span>Stillwater Ridge</span></a><a href="https://github.com/ZachKing/Stillwater-Ridge/issues">Report a problem ↗</a><a href="#top">Back to top ↑</a></footer>
+<dialog id="cinema" aria-labelledby="cinema-title">
+<div class="cinema-head"><h2 id="cinema-title">Stillwater Ridge <span>/</span> Alpha trailer</h2><button aria-label="Close trailer"><svg><use href="#x"/></svg></button></div>
+<video controls playsinline preload="none" poster="media/cover.jpg" width="1920" height="1080"><source src="media/stillwater-ridge.mp4" type="video/mp4"><track label="English" kind="captions" srclang="en" src="trailer.vtt"></video>
+<div class="cinema-info"><span>In-engine footage · 48 seconds</span><a href="media/stillwater-ridge.mp4" download>Download MP4 ↗</a></div>
+</dialog>
+</body></html>

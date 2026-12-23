@@ -1,0 +1,142 @@
+STILLWATER RIDGE
+Town Alpha 07    /    Windows x64    /    Co-op protocol 21
+
+A first morning in the reserve
+------------------------------
+
+Pick New Hunt for a solo season. Later, choose Continue. Starting another New
+Hunt replaces this copy's current solo season after confirmation. Save and
+return to the title before quitting. The server and solo seasons are separate.
+
+F1 opens the Field Guide. F2 at the title or pause menu opens the Outfitter.
+Use Tab to switch sections and Enter to keep your changes. Start with High
+at 1920 x 1080 on an RTX 2080 or similar hardware. Try Medium or Low if a
+busy area stutters. F3 cycles performance readings. Reference is intended
+for still views. Settings include tracking and wind aids, day length and
+injury detail. Hunting, animal injuries and field dressing appear in this
+alpha. Reduce injury detail before starting if you prefer.
+
+1. Around camp
+   Walk with WASD. Hold Ctrl to stalk, Shift to jog. C crouches, Z goes
+   prone. Press 0 to put your gear away. Tap T to read the wind. Find the
+   wall tent, the water urn under the cook fly, the cooler and the quad.
+   J opens the journal. Press the same item key to stow it.
+
+   Stand still with free hands. Hold 4 to drink 250 ml from your 1 L bottle.
+   Face the camp water tap and hold 4 to refill it. By a creek, crouch at
+   the edge, look down at the water and hold 4 to use the filter. Hold 5
+   to eat a trail bar bought at the general store. Release between uses.
+   You can also hold F at the tap to drink from the cup.
+
+   Inside the tent, hold F at the stove to add three hours of fuel. Look
+   at an empty cot, use the wheel to choose a solo sleep time, then hold F
+   to lie down. Release and press F again to get up. Solo sleep advances
+   wildlife, weather, chilling, thirst and search deadlines. In co-op you
+   recover gradually while the server clock continues at its usual pace.
+
+   Cold, thirst or exhaustion can put you down. A nearby teammate can
+   press F to help. Press F yourself to return to camp for $35. Your ATV
+   stays in the field. Dropped bags wait where you fell. Fees are in-game
+   funds and any shortfall comes out of later sales.
+
+2. Find the blacktail
+   Look for paired hoofprints and scuffs at the meadow edge. Morning feeding
+   spots change after repeated human contact, engine noise or gunshots.
+   Quiet days let the herd return. Practice at the bench can scare deer.
+
+   M opens the paper map. G raises the GPS. Tap to pin a place, scroll to
+   zoom, hold right click to look around and clear your pin to find camp.
+   B raises binoculars. Left click measures distance and horizontal range.
+
+   Press 1 for the rifle. Hold right click to aim. Use the wheel for zoom,
+   Shift to steady your breathing and the arrows for quarter-MOA adjustments.
+   The starting zero is 100 m. Left click fires, E cycles the bolt and R
+   tops up the magazine. At the bench east of camp, hold F at the green
+   tin to borrow practice ammunition. Walk away to restore field rounds.
+
+3. Recover and deliver
+   A starter tag covers one adult buck or doe. The first hit reserves it.
+   Stay on that animal. Follow its sign before weather erases it. An
+   unfinished search expires after 24 game hours. Holding X in the current
+   journal entry signs off early. Both outcomes spend the tag.
+
+   Face the downed animal and hold F to inspect. Drag to orbit, scroll to
+   zoom, Tab to change views, T for tissues and Space to replay. Enter
+   returns to the field. Press 3 for the field knife. Hold F to dress the
+   animal, then repeat for each quarter. Release F between actions.
+
+   Face a bag and hold F to lift it. Two hunters can both hold X to lift
+   together. Face the rear rack or camp cooler and hold F to stow a bag.
+   Face clear ground and hold F to set it down. Crouch by shallow water
+   and hold F to wash your hands, gloves or held knife. I changes gloves.
+
+   Leave each bag in the camp cooler for 30 game minutes. Solo sleep counts.
+   Take chilled loads to Cedar Crossing, about 10 km by road. Carry a bag
+   into the trading post and hold F at the counter for a quote. Hold F again
+   to accept or Esc to leave. After a first sale you can also request a
+   buck's trophy appraisal. Decline to keep it. A camp display is planned.
+
+   The first hunter spends the tag. The decisive shooter receives sale
+   rights. J and Tab show the party record. The buyer considers usable
+   weight, freshness, damage and recovery. Top-grade meat pays $8 per kg.
+   The outfitter sells a tag for $80 and 20 field rounds for $35. The
+   general store sells food. Try a meal at the diner. For gas or repairs,
+   park in the service bay and switch off the engine before walking inside.
+   Counters are staffed from 07:00 to 19:00. At night hold F at the bell
+   and wait for the clerk at the trading post, general store or fuel stop.
+
+4. Take the quad
+   Find the olive quad west of camp. With empty hands stand beside it and
+   press E. K starts the engine in Park or Neutral. At rest use Up or Down
+   to shift through Park, Reverse, Neutral, High and Low. From Park shift
+   up three times for High, waiting for the lever between shifts. W drives,
+   Ctrl softens the throttle, A/D steer and S or Space brakes. L switches
+   the lights and V changes the camera. Select Park, K to stop, E to step off.
+
+   Hold U for fuel or H for service beside a stopped quad. Camp and ranger
+   outposts replenish supplies. The rack carries 46 kg. Deep water can
+   stall the engine. After a rollover, stand on the seat side and hold H
+   with the landing area clear. For a major recovery walk to the camp
+   equipment shed or a ranger outpost. Hold F at the yellow call box.
+   Recovery takes 1-4 minutes of play, costs $25 plus $4 per straight-line
+   kilometre and keeps cargo and damage. Leave an open bay. Service and
+   refuelling are separate. Check the timer on the phone or GPS.
+
+5. Hunt with friends
+   Everyone needs Town Alpha 07. Choose Multiplayer and Host a Hunt to
+   share a PC-hosted reserve. Enable private network joins only when you
+   want to accept guests. UDP 27245 must reach the host. Choose Start
+   shared hunt. On the physical phone (P), tap Bank and copy a different
+   guest invitation for each friend. Send the address and each code in
+   private. The session closes when its host leaves.
+
+   Guests choose Multiplayer and Direct Join. Enter a hunter name, the
+   host's IPv4 address and port (for example 192.0.2.10:27245), and the
+   private code with Ctrl+V. Press Enter to finish editing. Choose Save
+   to My Servers to return with this character, then Join reserve. Keep
+   the code private. Each character has a wallet, journal and ATV. Use
+   Bank on the phone to confirm transfers. Swipe up to go home.
+
+   An optional Linux installer and hosting guide are on the release page.
+   A dedicated host can give each hunter an invitation from the web console.
+   The Public tab requires an independently hosted directory. There is
+   no central matchmaking service. Use separate voice chat for this test.
+
+About this playtest
+-------------------
+The game is unsigned. It requires Windows 10 or 11 x64, AVX2 and FMA and
+a compatible Vulkan 1.3 driver. The installer checks device features.
+Keep reserve.pak and the notices beside the game. To remove this build,
+open the same installer, select its install location and choose Remove.
+It leaves saves in place. Back up the saves folder privately. It can
+contain saved invitations and host identity information.
+
+This alpha is still in development. Character faces and hand contact,
+lighting, vegetation and performance can vary. Trail cameras, built-in
+voice and the camp trophy display are still in development. Please report
+reproducible problems with the build number, solo or co-op mode, graphics
+preset, GPU, landmark, weather, time and the actions leading up to the
+problem. Keep private addresses, invites, saves and keys out of reports.
+
+Game page   https://zachking.github.io/Stillwater-Ridge/
+Feedback    https://github.com/ZachKing/Stillwater-Ridge/issues
